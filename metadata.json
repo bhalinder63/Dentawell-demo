@@ -1,0 +1,6 @@
+{
+  "name": "Dentawell",
+  "description": "Painless Dentistry for a Brighter Smile. A premium, modern, and compassionate dental clinic landing page in Gurugram.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
